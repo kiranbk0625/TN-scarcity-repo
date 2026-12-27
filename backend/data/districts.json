@@ -1,0 +1,382 @@
+[
+  {
+    "district": "Ariyalur",
+    "current_water_level": 48,
+    "current_rainfall": 850,
+    "projected_next_year_rainfall": 817,
+    "projected_next_year_water_level": 47.1,
+    "risk_score": 55.9,
+    "risk_category": "Moderate",
+    "note": "delta-adjacent, moderate"
+  },
+  {
+    "district": "Chengalpattu",
+    "current_water_level": 55,
+    "current_rainfall": 1150,
+    "projected_next_year_rainfall": 1180,
+    "projected_next_year_water_level": 55.7,
+    "risk_score": 42.4,
+    "risk_category": "Moderate",
+    "note": "coastal, decent rainfall"
+  },
+  {
+    "district": "Chennai",
+    "current_water_level": 38,
+    "current_rainfall": 1400,
+    "projected_next_year_rainfall": 1451,
+    "projected_next_year_water_level": 38.7,
+    "risk_score": 46.6,
+    "risk_category": "Moderate",
+    "note": "urban, high rainfall but low storage/high demand"
+  },
+  {
+    "district": "Coimbatore",
+    "current_water_level": 42,
+    "current_rainfall": 650,
+    "projected_next_year_rainfall": 617,
+    "projected_next_year_water_level": 40.9,
+    "risk_score": 65.1,
+    "risk_category": "High",
+    "note": "rain-shadow, industrial demand"
+  },
+  {
+    "district": "Cuddalore",
+    "current_water_level": 58,
+    "current_rainfall": 1250,
+    "projected_next_year_rainfall": 1288,
+    "projected_next_year_water_level": 58.9,
+    "risk_score": 37.8,
+    "risk_category": "Low",
+    "note": "coastal delta, good rainfall"
+  },
+  {
+    "district": "Dharmapuri",
+    "current_water_level": 40,
+    "current_rainfall": 850,
+    "projected_next_year_rainfall": 817,
+    "projected_next_year_water_level": 39.2,
+    "risk_score": 59.9,
+    "risk_category": "Moderate",
+    "note": "semi-arid plateau"
+  },
+  {
+    "district": "Dindigul",
+    "current_water_level": 44,
+    "current_rainfall": 800,
+    "projected_next_year_rainfall": 767,
+    "projected_next_year_water_level": 43.1,
+    "risk_score": 59.4,
+    "risk_category": "Moderate",
+    "note": "mixed plains/hills"
+  },
+  {
+    "district": "Erode",
+    "current_water_level": 41,
+    "current_rainfall": 700,
+    "projected_next_year_rainfall": 667,
+    "projected_next_year_water_level": 40.0,
+    "risk_score": 64.0,
+    "risk_category": "High",
+    "note": "semi-arid, textile belt demand"
+  },
+  {
+    "district": "Kallakurichi",
+    "current_water_level": 50,
+    "current_rainfall": 950,
+    "projected_next_year_rainfall": 919,
+    "projected_next_year_water_level": 49.2,
+    "risk_score": 51.9,
+    "risk_category": "Moderate",
+    "note": "inland plains"
+  },
+  {
+    "district": "Kanchipuram",
+    "current_water_level": 52,
+    "current_rainfall": 1150,
+    "projected_next_year_rainfall": 1180,
+    "projected_next_year_water_level": 52.7,
+    "risk_score": 43.9,
+    "risk_category": "Moderate",
+    "note": "coastal plains"
+  },
+  {
+    "district": "Kanniyakumari",
+    "current_water_level": 68,
+    "current_rainfall": 1650,
+    "projected_next_year_rainfall": 1726,
+    "projected_next_year_water_level": 69.6,
+    "risk_score": 31.0,
+    "risk_category": "Low",
+    "note": "high rainfall, southern tip"
+  },
+  {
+    "district": "Karur",
+    "current_water_level": 43,
+    "current_rainfall": 700,
+    "projected_next_year_rainfall": 667,
+    "projected_next_year_water_level": 42.0,
+    "risk_score": 63.0,
+    "risk_category": "High",
+    "note": "dry interior"
+  },
+  {
+    "district": "Krishnagiri",
+    "current_water_level": 39,
+    "current_rainfall": 800,
+    "projected_next_year_rainfall": 767,
+    "projected_next_year_water_level": 38.2,
+    "risk_score": 61.9,
+    "risk_category": "High",
+    "note": "semi-arid plateau, growing demand"
+  },
+  {
+    "district": "Madurai",
+    "current_water_level": 41,
+    "current_rainfall": 850,
+    "projected_next_year_rainfall": 817,
+    "projected_next_year_water_level": 40.2,
+    "risk_score": 59.4,
+    "risk_category": "Moderate",
+    "note": "interior plains"
+  },
+  {
+    "district": "Mayiladuthurai",
+    "current_water_level": 60,
+    "current_rainfall": 1300,
+    "projected_next_year_rainfall": 1342,
+    "projected_next_year_water_level": 61.0,
+    "risk_score": 35.4,
+    "risk_category": "Low",
+    "note": "Cauvery delta, high water availability"
+  },
+  {
+    "district": "Nagapattinam",
+    "current_water_level": 59,
+    "current_rainfall": 1300,
+    "projected_next_year_rainfall": 1342,
+    "projected_next_year_water_level": 60.0,
+    "risk_score": 35.9,
+    "risk_category": "Low",
+    "note": "Cauvery delta, coastal"
+  },
+  {
+    "district": "Namakkal",
+    "current_water_level": 40,
+    "current_rainfall": 750,
+    "projected_next_year_rainfall": 716,
+    "projected_next_year_water_level": 39.1,
+    "risk_score": 63.0,
+    "risk_category": "High",
+    "note": "dry interior, poultry-industry demand"
+  },
+  {
+    "district": "Perambalur",
+    "current_water_level": 47,
+    "current_rainfall": 900,
+    "projected_next_year_rainfall": 868,
+    "projected_next_year_water_level": 46.2,
+    "risk_score": 54.9,
+    "risk_category": "Moderate",
+    "note": "delta-adjacent"
+  },
+  {
+    "district": "Pudukkottai",
+    "current_water_level": 45,
+    "current_rainfall": 900,
+    "projected_next_year_rainfall": 868,
+    "projected_next_year_water_level": 44.2,
+    "risk_score": 55.9,
+    "risk_category": "Moderate",
+    "note": "interior plains"
+  },
+  {
+    "district": "Ramanathapuram",
+    "current_water_level": 33,
+    "current_rainfall": 700,
+    "projected_next_year_rainfall": 667,
+    "projected_next_year_water_level": 32.2,
+    "risk_score": 67.9,
+    "risk_category": "High",
+    "note": "rain-shadow, drought-prone"
+  },
+  {
+    "district": "Ranipet",
+    "current_water_level": 51,
+    "current_rainfall": 1050,
+    "projected_next_year_rainfall": 1073,
+    "projected_next_year_water_level": 51.6,
+    "risk_score": 47.5,
+    "risk_category": "Moderate",
+    "note": "inland plains"
+  },
+  {
+    "district": "Salem",
+    "current_water_level": 43,
+    "current_rainfall": 850,
+    "projected_next_year_rainfall": 817,
+    "projected_next_year_water_level": 42.2,
+    "risk_score": 58.4,
+    "risk_category": "Moderate",
+    "note": "mixed terrain"
+  },
+  {
+    "district": "Sivaganga",
+    "current_water_level": 38,
+    "current_rainfall": 800,
+    "projected_next_year_rainfall": 767,
+    "projected_next_year_water_level": 37.2,
+    "risk_score": 62.4,
+    "risk_category": "High",
+    "note": "interior, drought-prone"
+  },
+  {
+    "district": "Tenkasi",
+    "current_water_level": 62,
+    "current_rainfall": 1400,
+    "projected_next_year_rainfall": 1451,
+    "projected_next_year_water_level": 63.1,
+    "risk_score": 34.3,
+    "risk_category": "Low",
+    "note": "western ghats foothills, high rainfall"
+  },
+  {
+    "district": "Thanjavur",
+    "current_water_level": 57,
+    "current_rainfall": 1150,
+    "projected_next_year_rainfall": 1180,
+    "projected_next_year_water_level": 57.7,
+    "risk_score": 41.4,
+    "risk_category": "Moderate",
+    "note": "Cauvery delta, rice bowl"
+  },
+  {
+    "district": "The Nilgiris",
+    "current_water_level": 72,
+    "current_rainfall": 1900,
+    "projected_next_year_rainfall": 2007,
+    "projected_next_year_water_level": 74.0,
+    "risk_score": 28.8,
+    "risk_category": "Low",
+    "note": "hill district, highest rainfall"
+  },
+  {
+    "district": "Theni",
+    "current_water_level": 46,
+    "current_rainfall": 900,
+    "projected_next_year_rainfall": 868,
+    "projected_next_year_water_level": 45.2,
+    "risk_score": 55.4,
+    "risk_category": "Moderate",
+    "note": "western ghats foothills"
+  },
+  {
+    "district": "Thiruvallur",
+    "current_water_level": 50,
+    "current_rainfall": 1200,
+    "projected_next_year_rainfall": 1234,
+    "projected_next_year_water_level": 50.7,
+    "risk_score": 43.4,
+    "risk_category": "Moderate",
+    "note": "coastal plains, high urban demand"
+  },
+  {
+    "district": "Thiruvarur",
+    "current_water_level": 61,
+    "current_rainfall": 1300,
+    "projected_next_year_rainfall": 1342,
+    "projected_next_year_water_level": 62.0,
+    "risk_score": 34.9,
+    "risk_category": "Low",
+    "note": "Cauvery delta"
+  },
+  {
+    "district": "Tiruchirappalli",
+    "current_water_level": 46,
+    "current_rainfall": 900,
+    "projected_next_year_rainfall": 868,
+    "projected_next_year_water_level": 45.2,
+    "risk_score": 55.4,
+    "risk_category": "Moderate",
+    "note": "interior plains, Cauvery-adjacent"
+  },
+  {
+    "district": "Tirunelveli",
+    "current_water_level": 44,
+    "current_rainfall": 900,
+    "projected_next_year_rainfall": 868,
+    "projected_next_year_water_level": 43.2,
+    "risk_score": 56.4,
+    "risk_category": "Moderate",
+    "note": "mixed rain-shadow/foothills"
+  },
+  {
+    "district": "Tirupathur",
+    "current_water_level": 41,
+    "current_rainfall": 850,
+    "projected_next_year_rainfall": 817,
+    "projected_next_year_water_level": 40.2,
+    "risk_score": 59.4,
+    "risk_category": "Moderate",
+    "note": "semi-arid plateau"
+  },
+  {
+    "district": "Tiruppur",
+    "current_water_level": 37,
+    "current_rainfall": 650,
+    "projected_next_year_rainfall": 617,
+    "projected_next_year_water_level": 36.1,
+    "risk_score": 67.5,
+    "risk_category": "High",
+    "note": "rain-shadow, textile-industry high demand"
+  },
+  {
+    "district": "Tiruvannamalai",
+    "current_water_level": 45,
+    "current_rainfall": 950,
+    "projected_next_year_rainfall": 919,
+    "projected_next_year_water_level": 44.3,
+    "risk_score": 54.3,
+    "risk_category": "Moderate",
+    "note": "inland plains"
+  },
+  {
+    "district": "Tuticorin",
+    "current_water_level": 34,
+    "current_rainfall": 650,
+    "projected_next_year_rainfall": 617,
+    "projected_next_year_water_level": 33.1,
+    "risk_score": 69.0,
+    "risk_category": "High",
+    "note": "rain-shadow, coastal industrial demand"
+  },
+  {
+    "district": "Vellore",
+    "current_water_level": 48,
+    "current_rainfall": 1000,
+    "projected_next_year_rainfall": 1020,
+    "projected_next_year_water_level": 48.5,
+    "risk_score": 50.6,
+    "risk_category": "Moderate",
+    "note": "inland plains"
+  },
+  {
+    "district": "Villupuram",
+    "current_water_level": 53,
+    "current_rainfall": 1100,
+    "projected_next_year_rainfall": 1127,
+    "projected_next_year_water_level": 53.7,
+    "risk_score": 44.9,
+    "risk_category": "Moderate",
+    "note": "coastal-adjacent plains"
+  },
+  {
+    "district": "Virudhunagar",
+    "current_water_level": 35,
+    "current_rainfall": 700,
+    "projected_next_year_rainfall": 667,
+    "projected_next_year_water_level": 34.2,
+    "risk_score": 66.9,
+    "risk_category": "High",
+    "note": "rain-shadow, drought-prone"
+  }
+]
